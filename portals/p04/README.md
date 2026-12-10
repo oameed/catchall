@@ -26,6 +26,7 @@
 
 ## <a id="similar-or-inspirational-works"></a>Similar/Inspirational Works  
 
+[[view]](https://openai.com/index/mazda-openai-automotive-design-astra/) 2026. OpenAI. _How Mazda and OpenAI are rethinking automotive design with Astra_  
 [[view]](https://arxiv.org/abs/2403.07815) 2024. Ansari. _Chronos: Learning the Language of Time Series_  
 [[view]](https://arxiv.org/abs/2403.03929) 2024. Meo. _Extreme Precipitation Nowcasting using Transformer-based Generative Models_  
 [[view]](https://arxiv.org/abs/2212.12794) 2022. Lam. _GraphCast: Learning skillful medium-range global weather forecasting_  
