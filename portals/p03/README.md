@@ -1,4 +1,4 @@
-# A Course in Machine Learning
+# An Introduction to Machine Learning
 
 [**A Review of Machine Learning**](#a-review-of-machine-learning)  
 
